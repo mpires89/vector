@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+chroma_db/
+
+# Poetry / virtualenvs
+.venv/
+venv/
+*.egg-info/
+dist/
+
+# macOS
+.DS_Store
